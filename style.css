@@ -1,0 +1,27 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    text-align: left;
+}
+
+header {
+    background-color: #d63c77;
+    color: white;
+    padding: 20px;
+}
+
+button {
+    background-color: #a0e0c2;
+    color: rgb(9, 9, 9);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s; /* Un efecto suave */
+}
+
+button:hover {
+    background-color: #1b8a3c;
+}
