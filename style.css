@@ -25,3 +25,41 @@ button {
 button:hover {
     background-color: #1b8a3c;
 }
+input, select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc; /* Un borde gris suave */
+    font-size: 16px;
+    width: 60%; /* Que ocupen el 60% del ancho */
+    margin-bottom: 10px;
+}
+ul {
+    list-style-type: none; /* Quita los puntos negros feos */
+    padding: 0;
+}
+
+li {
+    background-color: white;
+    border-bottom: 1px solid #ddd; /* Una rayita gris abajo */
+    padding: 10px;
+    color: #333;
+    font-size: 14px;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.boton-borrar {
+    background-color: #e74c3c; /* Rojo */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-left: 10px; /* Separarlo un poco del texto */
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.boton-borrar:hover {
+    background-color: #c0392b; /* Rojo más oscuro */
+}

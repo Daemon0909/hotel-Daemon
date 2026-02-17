@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
@@ -17,10 +19,31 @@
     <main>
         <br><br>
         <section>
-            <h2>Reserva Inmediata</h2>
-            <p>Prueba nuestro nuevo sistema inteligente.</p>
-            
-            <button onclick="reservarHabitacion()">Reservar Ahora</button>
+            <h2>Reserva tu Estadía</h2>
+
+            <p>Nombre del Huésped:</p>
+            <input type="text" id="nombreUsuario" placeholder="Escribe tu nombre aquí...">
+
+            <p>Tipo de Habitación:</p>
+            <select id="tipoHabitacion">
+                <option value="Sencilla">Sencilla ($500)</option>
+                <option value="Doble">Doble ($900)</option>
+                <option value="Suite">Suite Presidencial ($2000)</option>
+            </select>
+
+            <br><br> <button onclick="hacerReserva()">Confirmar Reserva</button>
+
+            <h3 id="mensajeSalida" style="color: #27ae60;"></h3>
+
+            <div
+                style="background-color: #dff9fb; padding: 20px; border-radius: 10px; border: 2px solid #badc58; margin-top: 20px;">
+                <h3>💰 Total en Caja: $<span id="totalDinero">0</span> MXN</h3>
+            </div>
+
+            <h4>📋 Historial de Reservas (En tiempo real):</h4>
+            <ul id="listaHistorial">
+            </ul>
+            </div>
         </section>
     </main>
 
@@ -32,4 +55,5 @@
     <script src="script.js"></script>
 
 </body>
+
 </html>
